@@ -1,0 +1,40 @@
+SPDX-Exception-ID: LicenseRef-LGPL-style-exception-for-module-dynamic-loading
+
+ADDITIONAL PERMISSIONS
+######################
+
+1. Permission for Dynamic Loading
+=================================
+As a supplement to the terms of this License, the copyright holders of this
+Program grant you the additional permission to combine this Program with a
+database server engine by means of dynamic loading (such as a shared object
+file, .so), execution as a background worker, or inclusion in a common
+distribution (such as a container image), provided that the database server
+engine is distributed under an OSI-approved Open Source license (such as the
+PostgreSQL License, BSD, MIT, Apache 2.0, or GPL). See
+https://opensource.org/licenses for a list of OSI-approved licenses.
+
+2. Permission regarding Combined Works
+======================================
+The act of loading this Program as a module into an Open Source database server
+process, or distributing it alongside such a server, shall not be treated as
+the creation of a "covered work" or "combined work" that requires the server
+engine or the surrounding operating environment to be licensed under the terms
+of the AGPLv3. This permission is void if the database server engine is a
+proprietary or "closed source" derivative work.
+
+3. Permission for Application Interoperability
+==============================================
+The interaction between an external application and this Program via standard
+SQL interfaces or the database’s extension API is permitted. Such interaction
+does not constitute the creation of a combined work, and this License does not
+require the source code of such external applications to be disclosed,
+regardless of the application's license.
+
+4. Retention of Reciprocity for the Program
+===========================================
+These additional permissions do not waive the requirements of the AGPLv3 as
+they apply to this Program itself. If you modify this Program and provide its
+functionality to users via a network (pursuant to Section 13), you must make
+the Corresponding Source of your modified version of this Program available
+under the terms of the AGPLv3.
